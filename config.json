@@ -1,5 +1,0 @@
-{
-  "watch_path": "test_folder",
-  "interval_seconds": 5,
-  "ignore_patterns": ["*.tmp", "*.log", "__pycache__/*", ".git/*", "*.pyc"]
-}
